@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Windows device files (avoid indexing issues)
+client/nul
+
+# Build outputs (these can be rebuilt)
+client/dist/
+
+# Temp/test files
+test-results/
+*.md.temp

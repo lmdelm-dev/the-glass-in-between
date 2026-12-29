@@ -1,0 +1,11 @@
+{
+  "name": "@the-glass-in-between/e2e",
+  "private": true,
+  "description": "E2E test helpers for The Glass In Between",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "concurrently": "^10.1.0",
+    "playwright": "^1.66.1",
+    "socket.io-client": "^4.7.5"
+  }
+}

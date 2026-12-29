@@ -1,0 +1,19 @@
+{
+  "name": "the-glass-in-between-client",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Client for The Glass In Between — browser game",
+  "scripts": {
+    "dev": "npx esbuild src/main.ts --bundle --outfile=dist/bundle.js --serve=8080 --loader:.png=file --loader:.wav=file --loader:.mp3=file",
+    "build": "npx esbuild src/main.ts --bundle --outfile=dist/bundle.js --minify",
+    "tsc": "npx tsc --noEmit"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^5.6.0",
+    "socket.io-client": "^4.7.5"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.7.5"
+  }
+}

@@ -1,0 +1,307 @@
+THE GLASS IN BETWEEN
+DEVELOPER LORE BIBLE A psychological horror story about separation, manufactured scarcity, identity, complicity, and the
+terrible distance between seeing another person and recognizing them.
+INTERNAL CANON · STORY FOUNDATION · HIDDEN TRUTHS · ENDINGS
+"You can see everyone. You can hear everyone. But can you trust anyone?"
+Version 1.0 | 28 December 2026
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+1
+
+How to read this document
+This document is written from the creator's perspective. It contains the public-facing premise, the intended emotional experience, the hidden history of the Institute, mysteries that players may never solve, and the canonical logic behind the endings.
+Some truths are deliberately withheld from players. They are included here so the developer can plant consistent clues without explaining the mystery too early. Not every secret should be discoverable. Ambiguity is part of the design.
+Canon principle: players create their own identities. There are no fixed protagonist characters, prescribed personalities, or mandatory moral roles. The people who enter the Institute are player-created people, shaped by what they choose and what they do to one another.
+Core identity
+· Title: The Glass In Between.
+· Genre: psychological horror, social narrative, mystery, and survival drama.
+· Core premise: a group of strangers awaken in an isolated facility, each separated by transparent barriers. They can see and communicate with one another, but cannot freely reach one another.
+· Central promise: one person is told they can win freedom. The system is built to make cooperation appear foolish and betrayal appear practical.
+· Core contradiction: the announced competition has one winner, yet even the winner cannot truly win.
+· Secret possibility: two players can escape together by refusing the premise that another person must lose.
+· Scale: the participant count is intentionally undecided; the story should support a small group and scale toward a larger group without changing its central meaning.
+The story in one sentence
+"The Institute places people behind glass, convinces them that freedom is scarce, and watches them turn one another into enemies--because the experiment is not measuring who deserves to live, but whether people will accept a cruel definition of reality when it is presented as their only choice."
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+2
+
+01 -- The world before the first awakening
+The Institute does not belong to any publicly acknowledged government, corporation, university, or military. Its origin is obscured by layers of shell organizations, abandoned research grants, erased records, and deliberately contradictory histories. The facility is isolated, but its influence is not necessarily limited to one physical location.
+The outside world is never fully explained. This is intentional. Players should not know whether the Institute is beneath a city, in a remote industrial zone, inside an abandoned research complex, or somewhere more difficult to classify. The uncertainty makes the facility feel less like a location and more like a condition.
+The Institute was built around a question that became an obsession: if people are told that only one of them can be free, how long before they begin treating one another as obstacles rather than human beings?
+The original research question
+"Does scarcity reveal human nature--or can the people who manufacture scarcity make human nature look exactly as they predicted?"
+The researchers believed that moral behavior could be studied under pressure. Their early work began as a study of trust, social cooperation, and decision-making in constrained environments. Over time, the research became corrupted by a demand for clean, repeatable outcomes. The researchers stopped asking what people might do and began constructing conditions that would make certain actions more likely.
+The facility's architecture is part of the experiment. Glass permits visibility without contact. Communication systems permit intimacy without physical presence. Records preserve statements while stripping them of context. The environment makes people witnesses to one another's suffering while keeping them uncertain about what they can actually do.
+The facility
+· The Chambers: individual spaces divided by transparent barriers. They provide privacy imperfectly: silhouettes, reflections, sound leaks, and indicator lights can betray a person's presence.
+· The Common Room: a shared visual space in which participants can observe one another but cannot assume that everyone has the same information.
+· The Archive: a repository of recordings, transcripts, photographs, corrupted indexes, and fragments from earlier trials.
+· The Examination Rooms: controlled spaces where participants encounter evidence, dilemmas, and versions of events that may contradict one another.
+· The Observation Wing: an area associated with the people who monitor the experiment. Its true purpose is concealed.
+· The Control Room: believed to be the source of the radio voice. Its existence, location, and current operator are not initially verifiable.
+The facility's life-support systems are finite or presented as finite. Food, light, air quality, temperature, and access to safe spaces become sources of anxiety. The story should not reduce these pressures to a simple countdown. Their purpose is to make uncertainty inhabit ordinary life.
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+3
+
+02 -- The glass
+The glass is the game's defining image and its central metaphor. It is not merely a wall between rooms. It is the visible form of a human boundary: the distance between knowing that another person exists and being able to reach them.
+Participants can see faces, gestures, tears, exhaustion, and anger. They can speak through radios, speakers, terminals, or other limited communication channels. They may exchange messages and evidence. But visibility is not intimacy, and communication is not understanding.
+The barrier is engineered to resist force. Attempts to push, strike, or break through it cause injury. This is not intended as a puzzle that rewards enough violence. It is a recurring reminder that the Institute has made direct contact physically costly.
+What the glass means
+· Reflection: participants see the other person and themselves at the same time. Accusations can become self-portraits.
+· Distance: a person can be close enough to recognize and too far away to help.
+· Misinterpretation: gestures and expressions can be read incorrectly through reflections, distortion, lighting, and fear.
+· Witness: the glass forces people to watch events they cannot necessarily stop.
+· Choice: the barrier is real, but the belief that betrayal is inevitable is manufactured.
+"There is a difference between being alone and being separated from someone you can see."
+The rule the Institute wants everyone to believe
+The Institute wants participants to believe that the glass represents the natural order of the world: each person is fundamentally alone, and any attempt to cross the distance is sentimental or foolish. The secret ending challenges that belief. The glass is a designed barrier, not proof that connection is impossible.
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+4
+
+03 -- The opening: a kindness with teeth
+The game begins in darkness. The participants are already present, but the player does not initially understand the room, the facility, or the number of people involved. A gentle, almost childlike melody plays. It should feel safe, familiar, and faintly out of place. The music stops abruptly. Silence follows. The first voice is deep, calm, articulate, and reassuring. It does not shout. It does not sound like a conventional villain. Its politeness is part of the threat.
+The first transmission -- canonical draft
+"Hello, and welcome. I hope you're comfortable. Although, I suppose comfort is a rather meaningless concept when one has no idea where one is."
+"Look around. Those unfamiliar faces. Those frightened eyes. Those trembling hands. Beautiful, aren't they?"
+"Every one of you arrived here carrying something. A memory. A regret. An ambition. Perhaps a secret. And yet, despite all your differences, you share one rather extraordinary similarity. You all want the same thing. Freedom."
+"Human beings have spent centuries philosophizing about freedom, morality, justice, and compassion. They have built civilizations upon these principles, written countless books defending them, and waged wars in their names. And yet, when confronted with the possibility of losing everything, how quickly those principles become negotiable."
+"Please, don't misunderstand me. I have not brought you here to punish you. Quite the opposite. I have brought you here to offer you an opportunity: an opportunity to discover who you truly are. Not who you pretend to be. Not who society expects you to be. But who remains when the world stops rewarding you for being good."
+"Cooperation is a fine idea. Trust is a beautiful thing. Friendship, loyalty, sacrifice--such magnificent words. But words are remarkably inexpensive, aren't they? Anyone can promise loyalty when betrayal has no price. Anyone can preach morality when survival isn't at stake."
+"So, I have prepared a little experience for you. You will be given opportunities. You will encounter difficulties. You will meet people who may become your greatest allies--or your most unfortunate mistakes."
+"Sometimes, the person standing between you and salvation isn't your enemy. Sometimes, it's the person you trusted to save you."
+"But please, do enjoy yourselves. After all, you are free to make your own decisions. How wonderful. How terribly unfortunate."
+"Don't look for the monster in my voice. Listen for your own choices."
+The voice introduces the group as participants in an opportunity for freedom. It does not immediately call them prisoners. The language is deliberately warm and ambiguous. Only later does the player understand how much the announcement omitted.
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+5
+
+04 -- The people are the players
+There are no fixed cast members who occupy the roles of hero, villain, genius, coward, victim, or savior. The player chooses or creates who they are: name, appearance, self-presentation, personal history, and the identity they wish to bring into the facility. The world does not assign them a moral category.
+A player's identity is not a class or a stat sheet. It is a story they tell about themselves, a set of claims that can be tested by their actions. Someone may describe themselves as honest and later lie. Someone may arrive expecting to betray others and discover a bond they did not plan for. Someone may act generously for reasons that are not entirely generous.
+The player's past
+The player's background should be flexible and partly self-authored. The game can invite players to establish details about their past, but it should avoid forcing a single canon biography on everyone. Selected details may shape what the Institute knows, what evidence appears, or how other people interpret the player.
+A crucial distinction: the game should not tell the player what their choices mean. It should preserve evidence of those choices and let other people form opinions. The same act may be interpreted as kindness, weakness, strategy, guilt, or manipulation.
+Consequences are the real character system
+· Promises remembered, broken, fulfilled, or disputed.
+· Information shared, withheld, fabricated, or selectively edited.
+· Trust built through repeated behavior rather than a visible morality meter.
+· Relationships that change as players learn new facts or reinterpret old events.
+· Reputations that differ between participants because each person has seen a different part of the truth.
+· Consequences that persist even when a player regrets the decision that caused them.
+Developer rule: never label a player 'good' or 'evil' in the underlying narrative. Store what happened, who witnessed it, what evidence exists, and what each person believes happened. Let the human meaning remain contested.
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+6
+
+05 -- The promise of one winner
+The Institute announces that only one participant can receive the final prize: freedom. This claim is the engine of the social conflict. It makes every other person appear to be a competitor, even when cooperation would be more humane or more rational.
+The rules are intentionally incomplete. The voice gives instructions, but important conditions remain unstated. Participants are encouraged to investigate, communicate, negotiate, form alliances, exchange messages, and interpret the facility. They can never be certain whether an opportunity is genuine, whether a rule is complete, or whether another participant has received different information.
+The story's pressure comes from forced friction, not from a conventional combat loop. The drama is created through conversation, observation, discovery, negotiation, deception, and consequences. Violence may exist in the fiction, but the core identity is psychological and interpersonal.
+Why the competition feels real
+The Institute does not need to tell every participant to hate the others. It only needs to make each person fear that someone else will act first. Scarcity becomes a rumor before it becomes a fact. A missing resource can be interpreted as theft. A delayed message can look like betrayal. A private conversation can become evidence in a public accusation.
+The participants begin to police one another. They create informal rules, punishments, alliances, and hierarchies. The Institute watches these structures emerge and then introduces information that destabilizes them.
+"The most efficient prison is one in which the prisoners begin designing the locks."
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+7
+
+06 -- The Archive and the history beneath the story
+The Archive is the first major fracture in the official narrative. It contains material that appears to belong to earlier groups: audio recordings, damaged transcripts, time-stamped notices, photographs with missing names, and references to experiments whose official records claim they never occurred.
+The records do not form a clean chronological history. Some are duplicated with altered metadata. Some contain voices that appear in later recordings. Some refer to rooms that the current facility map does not show. The player should be able to build theories, but no single discovery should explain everything.
+The repeating pattern
+Earlier groups were also told that they had a chance to earn freedom. Their members developed alliances, rivalries, and theories about the Institute. They argued over whether the voice was honest. Some tried to expose the experiment. Others attempted to win. The Archive preserves their words, but not always the context needed to understand them.
+One damaged recording says:
+"We thought the others were the reason we couldn't leave. We were wrong. We thought the man behind the radio was watching us. He wasn't the only one. They were watching each other. And eventually, we did their work for them."
+The Archive's hidden structure
+The Archive is not simply a library of past failures. It is also a record of how the Institute learned to tell stories about its own participants. Reports classify people according to the Institute's preferred interpretations. A participant described as 'uncooperative' in one report may have been trying to warn others. A participant described as 'unstable' may have discovered a contradiction in the rules.
+The Institute edits context, not necessarily facts. It can preserve a true sentence while hiding the question that prompted it. This makes the Archive dangerous: evidence can be authentic and still produce a false conclusion.
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+8
+
+07 -- The hidden history: what the developer knows
+DEVELOPER-ONLY CANON: The Institute began as a research project intended to test whether cooperation could survive uncertainty. Its earliest architects believed that trust was measurable if people were placed in controlled situations where they had incomplete information.
+The original project was not designed as a death game. It was a study of social behavior under pressure. The early researchers wanted to understand why people cooperate, when they stop cooperating, and how groups decide what counts as fair. They designed transparent partitions to preserve observation while reducing direct interference.
+The glass was initially a scientific instrument: it allowed researchers to observe participants without entering their social environment. Later, it became the central symbol and practical instrument of the experiment.
+DEVELOPER-ONLY CANON: The project became corrupted when its sponsors demanded a decisive result. Nuance was considered an unacceptable outcome. The researchers were pressured to prove a thesis: that when survival is framed as exclusive, people will eventually abandon solidarity.
+The Institute then began manufacturing scarcity, controlling the timing and distribution of information, and presenting partial rules as complete rules. It did not need every participant to betray someone. It needed enough uncertainty that betrayal could always be rationalized.
+The first contradiction
+The earliest research found that people sometimes cooperated even when the system rewarded competition. Some participants shared resources, refused to identify scapegoats, or chose to preserve another person's chance of escape. These results threatened the project's central thesis.
+DEVELOPER-ONLY CANON: The earliest successful cooperative outcome was deliberately removed from the official archive. It was not a clean victory, and it did not prove that people are naturally good. It proved something much more inconvenient: the environment could not fully determine what people would choose.
+Why the voice exists
+The voice is a carefully maintained public persona. It combines reassurance, philosophical language, selective honesty, and deliberate ambiguity. Its function is not only to issue instructions. It gives participants a story about what is happening and encourages them to interpret their own behavior through that story.
+DEVELOPER-ONLY CANON: The voice is not a supernatural entity and should not be confirmed as one. The person currently speaking may be the former winner, a successor, or a role maintained by several operators. The Institute's records intentionally contradict one another. The developer should know that the voice is a position, not necessarily a single irreplaceable person.
+This preserves the possibility that the man behind the radio is both a person and an institution: someone who once experienced the experiment, accepted its logic, and became its spokesperson. His personal history should remain partly unresolved.
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+9
+
+08 -- The deepest secret: the experiment's real subject
+The public explanation is that the Institute tests human nature. The hidden truth is more disturbing: the Institute is testing whether people will accept the Institute's explanation of human nature.
+It creates conditions that reward suspicion, then points to suspicion as proof that humans cannot trust one another. It withholds context, then treats confusion as evidence of irrationality. It makes cooperation costly, then calls the absence of cooperation natural. It announces that only one person can win, then interprets every act of solidarity as an anomaly.
+DEVELOPER-ONLY CANON: The Institute's central scientific claim is circular. It manufactures the behavior it claims merely to observe. Its reports are not neutral descriptions; they are instruments used to make the experiment's conclusion appear inevitable.
+The experiment is also about the audience
+The player is not the only observer. The player watches other participants and forms judgments. They may decide that a stranger is dangerous based on a pause, a rumor, or a cropped recording. They may interpret silence as guilt. They may cheer when a manipulator is exposed and overlook the manipulation used to expose them.
+The story should occasionally make the player confront the speed with which they judged someone. It should not scold them or provide a moral lecture. It should present a later piece of evidence that changes the meaning of an earlier scene.
+DEVELOPER-ONLY CANON: The most important observer is not the man behind the radio. It is the player who believes they are outside the experiment because they are only playing a game. The story's final mirror is aimed at the person holding the controller.
+A philosophical foundation
+"If you place a person in a world where every door appears to close behind someone else, do you learn what that person is--or only what your world has taught them to fear?"
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+10
+
+09 -- The man behind the radio
+The voice should remain controlled. It never needs to shout, laugh theatrically, or announce itself as evil. It speaks as if the experiment is an intellectual conversation and the participants are guests who have misunderstood the invitation.
+Its most unsettling quality is its ability to sound reasonable. It uses true observations to support incomplete conclusions. It acknowledges fear while refusing responsibility for creating it. It offers freedom as though it were a gift, while hiding the conditions that make freedom scarce.
+What the voice believes
+The speaker believes that people are capable of extraordinary cruelty when they can explain it to themselves. He may also believe that the Institute reveals something real about people. His tragedy is that he confuses a pattern produced by coercion with a universal truth.
+He is not omniscient. He can be surprised. He may misunderstand participants. He may rely on reports that are incomplete or manipulated by other operators. His confidence is part of the performance, not proof that he controls everything.
+A recurring line
+"Don't look for the monster in my voice. Listen for your own choices."
+This line should recur in altered contexts. Early on, it sounds like a warning. Later, it sounds like an accusation. Near the end, it may become an admission: the voice is asking the participants to look inward because it cannot bear to look honestly at the system it serves.
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+11
+
+10 -- The endings
+The endings are not moral grades. They are different conclusions to a particular history of decisions, relationships, discoveries, and beliefs. The game should not announce that one ending makes the player good or bad. It should let the player understand what their path has cost.
+Ending I -- The Last Survivor
+The player becomes the final remaining participant and is congratulated. A door opens into a clean, quiet room. The player is given a document announcing that they have been selected to continue the experiment. The previous director was also a winner. The player has not escaped the institution; they have inherited its role.
+"You wanted to be the last one standing. And here you are. Alone. Isn't that what you wanted?"
+Meaning: winning under the Institute's terms reproduces the Institute.
+Ending II -- The Empty Room
+The player has betrayed, outmaneuvered, or alienated everyone. They reach the apparent exit, but the room beyond is empty. They are free to leave, yet they cannot reconcile freedom with the absence of anyone they trust. The ending does not claim that they are physically unable to leave; it shows that the life they imagined winning has been hollowed out.
+"You spent so much time learning how to recognize a lie. Tell me--when was the last time you recognized the truth?"
+Meaning: survival can preserve the body while destroying the relationships that made survival meaningful.
+Ending III -- The Good Person
+The player repeatedly chooses to help others and refuses to treat people as disposable. Their actions may still have consequences they did not intend. They may be exploited, misunderstood, or left behind. A final message they wrote is found by another participant, who reads it and deletes it. The act is small, almost invisible.
+"I hope you become someone you can live with."
+Meaning: kindness does not guarantee success, recognition, or a happy ending. Its value cannot be measured only by reward.
+Ending IV -- The Architect
+The player learns enough to reach the control room and chooses to take control rather than dismantle the system. They sit before the microphone. A new group awakens. The player begins the familiar announcement.
+"Hello, and welcome. I hope you're comfortable."
+Meaning: the desire to control a cruel system can become indistinguishable from the desire to preserve it.
+Ending V -- The Silence
+The player withdraws from the competition and refuses to provide the Institute with the reactions it expects. The other participants continue making choices. The facility deteriorates. The voice asks whether the player's refusal is rebellion or surrender. The game does not answer.
+"There was never a question you were required to answer."
+Meaning: refusal may be the only remaining form of agency--or it may be another form of abandonment. The ambiguity is intentional.
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+12
+
+Secret Ending VI -- The Glass Between Two
+Two players reach the final stage without reducing their relationship to a temporary bargain. They have shared information when withholding it would have been safer. They have given one another opportunities to betray and chosen not to. They discover an old record describing a dual authorization path that the Institute has hidden because it contradicts the one-winner premise.
+The final chamber offers each person a separate path and makes clear that one could leave alone. The voice tries to persuade them that they have already come too far to risk their individual escape. They refuse the choice as presented. They authorize the exit together.
+"Two of you? Together? How very inconvenient."
+They step outside into morning. They do not know whether the outside world is safe, whether they can trust each other, or whether the Institute has ended. Their victory is not happiness. It is the refusal to accept that another person's freedom must be the price of their own.
+"Two people left. The experiment did not end. But for the first time, it failed to get what it wanted."
+Meaning: the secret ending is not a reward for being nice. It is a difficult, evidence-based act of mutual trust that disproves the Institute's assumption without pretending that trust repairs everything.
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+13
+
+11 -- Developer-only mysteries and Easter eggs
+These details are intended to reward careful observation, repeated playthroughs, and community investigation. They should not be presented as a checklist. Some should remain unresolved even after players find them.
+Easter egg A -- The impossible timestamp
+A damaged Archive file is timestamped several minutes in the future relative to the facility's internal clock. If the player returns after a later story event, the timestamp now matches the time of a conversation that has not yet occurred in that player's session.
+DEVELOPER-ONLY CANON: The Institute's archive system does not simply store recordings. It stores predicted or pre-authored event templates that are later matched to real events. The future timestamp is a clue to the Institute's ability to stage, anticipate, or retroactively classify events--not proof of time travel.
+Easter egg B -- The empty participant number
+The room directory skips one participant number. Searching for it returns a blank profile with a single field: 'status: acknowledged'. No name, image, or history is available.
+DEVELOPER-ONLY CANON: The missing number is not a secret playable character. It represents a participant whose identity was intentionally removed from the record after refusing the experiment's categories. The number should recur in unrelated documents.
+Easter egg C -- The lullaby
+The opening melody can be heard faintly in an Archive recording from an earlier trial. In that recording, it is being hummed by someone who is not visible. The melody also appears as a few notes in the facility's ventilation hum.
+DEVELOPER-ONLY CANON: The melody predates the Institute's current leadership. It was part of the earliest human-centered research project, used to reduce anxiety before interviews. The Institute repurposed it as an emotional trigger: comfort became the sound that precedes distress.
+Easter egg D -- The reversed reflection
+In a specific observation window, the player's reflection appears to move a fraction of a second later than the player. It happens only once, and only if the player stands still long enough.
+DEVELOPER-ONLY CANON: The effect is a subtle visual reminder that the player is being observed and recorded. It should not be explained as a ghost or supernatural presence.
+Easter egg E -- The phrase that should not exist
+A terminal occasionally displays: 'THE WALL IS NOT THE BOUNDARY.' It disappears when opened. The phrase appears in a much older document attributed to the original research team.
+DEVELOPER-ONLY CANON: The phrase refers to the narrative boundary between the player's choices and the Institute's interpretation of them. The system's real power is not glass or doors; it is the story it convinces people to tell about their own actions.
+Easter egg F -- The director's chair
+In one ending, the chair behind the radio is empty. In another, a coat hangs over it. In a third, a reflection suggests someone is sitting there, but the room is empty when viewed directly.
+DEVELOPER-ONLY CANON: There is no single canonical visual answer to who operates the voice at every moment. The chair is an office, a role, and a succession. Different people have occupied it. The Institute survives the people who run it.
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+14
+
+12 -- The deepest hidden layer: the experiment before the experiment
+This is the most protected piece of lore. It should never be delivered as a complete exposition scene. It exists to guide environmental details, document fragments, and the developer's understanding of the world.
+DEVELOPER-ONLY CANON: Before the Institute became a place of coercion, a small research group studied a different question: can people understand one another without sharing the same experience? They used glass partitions not to imprison participants, but to create a space where people could observe one another while retaining separate perspectives. The project was called 'Between'.
+The original team believed that empathy was not the same as agreement. They wanted to understand whether two people could recognize each other's reality without needing to become identical. Their early notes emphasized listening, uncertainty, and the limits of observation.
+A later funding group reframed the project. The title 'Between' was retained, but the question changed. The new project no longer asked whether people could understand each other across a boundary. It asked how easily a boundary could make them misunderstand one another.
+DEVELOPER-ONLY CANON: The title The Glass In Between is a corrupted remnant of the original project's name and question. 'The glass' is the physical barrier. 'In between' is the space where interpretation, fear, projection, and the possibility of connection exist.
+The original researcher's final note
+"We built the glass so that people could see one another without pretending to know one another. They have turned it into a reason to stop trying."
+This note should be difficult to find. It may appear in a handwritten margin, an audio transcription error, or a file whose author field has been erased.
+What the developer should never confirm
+· Whether the Institute exists in one physical location or is one site in a larger network.
+· Whether the radio voice is one person, a succession of operators, or a maintained institutional identity.
+· Whether all previous experiments happened exactly as the Archive claims.
+· Whether the outside world is entirely ordinary, partially complicit, or simply unknown.
+· Whether the two-player ending destroys the Institute, merely escapes it, or creates a future the Institute cannot predict.
+These are not missing answers. They are deliberate negative space. The lore should feel deep because it has implications beyond what the player can verify.
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+15
+
+13 -- Narrative design rules
+Rules that protect the premise
+1. No fixed cast: do not write a mandatory roster of named protagonists with locked personalities. The participants are player-created. 2. No moral alignment meter: record actions, evidence, witnesses, and beliefs. Do not reduce a person to a good/evil score. 3. No single correct interpretation: evidence can be authentic but incomplete. Different players can reasonably interpret the same event differently. 4. No guaranteed betrayal: the game should create pressure, not force every player into cruelty. Genuine cooperation must remain possible. 5. No guaranteed salvation: even a successful escape should leave uncertainty, cost, or unresolved consequences. 6. Choices must persist: important decisions should change what information is available, who trusts whom, what events occur, and which endings remain possible. 7. The voice is not omnipotent: it can misjudge, conceal, and be surprised. Its authority should be unsettling, not magical. 8. Never explain every secret: the developer knows more than the player. Some mysteries exist to make the world feel larger than the playable story.
+What makes a choice meaningful
+A choice is meaningful when it changes something the player cares about, even if the result is delayed or ambiguous. A choice need not branch the entire plot immediately. It may change what another person believes, which message they preserve, what evidence they share, or how a later event is interpreted. The narrative system should distinguish between what happened, what was witnessed, what was recorded, what was reported, and what each participant believes. These are not interchangeable.
+A useful hidden data model
+· Event: what objectively happened in the simulation. · Witness: who directly saw or heard it. · Record: what the facility captured or stored. · Claim: what a participant says happened. · Belief: what another participant thinks happened. · Relationship: the evolving history between two participants. · Interpretation: the meaning a person assigns to the event. This separation is essential to the game's themes. A player may tell the truth and be disbelieved. A recording may be accurate and still misleading. A rumor may be false but cause real consequences.
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+16
+
+14 -- Themes, motifs, and recurring language
+Primary themes
+· Scarcity: when something is presented as limited, people may begin competing before they know whether the limit is real. · Identity: who a person claims to be versus what their actions reveal. · Complicity: people can help sustain a system they privately despise. · Witnessing: seeing suffering is not the same as helping. · Trust: trust is a risk, not a guarantee of safety. · Interpretation: facts do not speak without context; people decide what facts mean. · Freedom: escape from a room is not necessarily freedom from the ideas learned inside it.
+Visual motifs
+· Reflections layered over faces. · A chair visible through glass but never occupied when approached. · A child's melody interrupted by mechanical noise. · Numbers missing from otherwise orderly lists. · Messages with intact words but missing sender names. · Doors that open only after the player stops trying to force them. · A light that remains on in a room nobody can enter.
+Recurring phrases
+"The glass does not lie. People do. But the glass never tells you the whole truth."
+"A promise is only a sentence until keeping it becomes expensive."
+"You were not asked to trust them. You were given reasons to fear them."
+"Freedom is a word. The conditions attached to it are the experiment."
+"Don't look for the monster in my voice. Listen for your own choices."
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+17
+
+15 -- The final truth of The Glass In Between
+The Institute's greatest deception is not the claim that there can be only one winner. It is the claim that the participants' behavior proves the Institute was right about them all along. The Institute creates a world where people are separated, information is incomplete, resources feel scarce, and trust is dangerous. Then it watches what happens and calls the result human nature. But the secret ending reveals the flaw: the experiment can pressure people, mislead them, injure them, and make cooperation costly. It cannot make the meaning of another person disappear completely. Two players can still decide that the other is not merely an obstacle. That choice does not erase the suffering, undo the betrayals, or guarantee a happy future. It only breaks the experiment's central assumption.
+"One person can defeat everyone and still lose. Two people can lose almost everything and still refuse to make an enemy of each other."
+The final developer statement
+THE GLASS IN BETWEEN is a story about the space between people: the distance created by fear, the stories created by power, and the choices made when no one can promise that kindness will be rewarded. The player is not asked to become a hero. The player is asked to decide what their actions mean--and to live with the fact that other people may remember them differently.
+END OF DEVELOPER LORE BIBLE INTERNAL STORY CANON · VERSION 1.0
+
+THE GLASS IN BETWEEN | DEVELOPER LORE BIBLE
+
+18
+
+

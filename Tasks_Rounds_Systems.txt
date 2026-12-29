@@ -1,0 +1,165 @@
+The Glass In Between: Tasks, Rounds and Systems
+The playable core of the game: how a match flows, every task, how betrayal and manipulation work, and how players talk to each other and to the voice. Version 1.0 | 28 December 2026
+1. The match at a glance
+A full match has 6 rounds and takes about 45 to 60 minutes. Each round has 2 tasks, plus the chat phases around them, so a match holds 12 tasks in total. Rounds 1 and 6 are shorter. The middle rounds are the longest and cruelest. The game scales with the room: 4 players is a tight, intimate match, 12 players is chaos. Empty seats are filled by NPC participants. Every round follows the same rhythm:
+1. The Broadcast. The voice speaks. It announces the round's theme and a small, deniable change in the rules.
+2. The Glass Hour. Open conversation. Players talk in the group, in small circles, or in private whispers.
+3. Task One. A shared or private task, dark and playable in about three to five minutes. 4. The Interval. A short silence, with a chance to whisper and make deals. 5. Task Two. A second task, usually harder, often a betrayal point. 6. The Ledger. The voice reveals what happened, carefully edited, and the hidden state of
+the room shifts.
+2. The six rounds
+Round 1, The Invitation. Everyone is polite. The voice welcomes them and promises one winner. Tasks are low stakes and designed to make people reveal small things about themselves. Goal of the round: plant the first suspicion. Round 2, The Scarcity. The voice announces that resources are limited: light, food, air, or access. Tasks introduce sharing and hoarding. Goal: make people count what others have. Round 3, The Rumor. The voice leaks information, some true, some edited. Players receive conflicting versions of the same event. Goal: turn confusion into accusation. Round 4, The Alliance. The voice offers pairs and small groups a joint reward, then punishes the group that trusts too much. Goal: make players choose between a friend and the prize.
+1 / 11
+
+Round 5, The Reckoning. Betrayals surface. The Ledger reveals who lied, though always with context removed. Goal: break the alliances that survived. Round 6, The Door. The fake win. One player is chosen, the music swells, a door opens. Everyone else watches through the glass. Players who stayed true to each other may find the hidden path instead. Goal: the endings.
+3. How many tasks, and who does them
+There are 12 tasks per match, two in each round. Each round's pair mixes one group task and one private or pair task, so every player is sometimes in the spotlight and sometimes watching. Task types in the pool:
+· Shared tasks. Everyone participates, with a collective result. Cooperation looks foolish
+here.
+· Private tasks. Only one player gets the task, and can lie about it afterwards. · Pair tasks. Two players are linked, and can choose to trust or betray each other. · Vote tasks. The room decides something, and someone pays. · Evidence tasks. Players see documents and decide what to share, hide, fake or edit.
+Each task has a short setup, a dark hook, a decision with a cost, and a consequence that echoes into later rounds. The game never labels a choice as good or bad.
+4. The twelve tasks
+Each task lists its type, how it plays, the dark hook, and the betrayal point. All of them work on a phone with taps and short text.
+Round 1: The Invitation
+Task 1. The Introduction (group) Each player writes three short claims about themselves. One of them must be a lie. Everyone sees everyone's claims, and then the room votes on whose lie they spotted. Dark hook: the game quietly saves every claim. Later rounds quote them back, and the lie becomes evidence. Betrayal point: you can accuse someone of lying about something that was actually true. Task 2. The Gift (pair) The voice gives two players a small item each, such as a key, a note or a battery, and tells them they may swap or keep it. Neither sees what the other received. Dark hook: one of the items is worthless, and the voice never says which. Betrayal point: trade honestly, lie about what you hold, or refuse to trade.
+2 / 11
+
+Round 2: The Scarcity
+Task 3. The Lights (group) The chamber lights dim. A limited pool of power points appears, fewer than the number of players. Each player secretly allocates points to their own chamber or to another's. Dark chambers lose their view of the room. Dark hook: when you are in the dark, you can still be seen, but you cannot see. Betrayal point: promise to share power, then keep it all. Task 4. The Ration (private) One player is told that a limited supply is theirs to distribute, and that they must decide in secret who receives it. The voice tells the others only that "someone is deciding." Dark hook: the receivers never find out whether they were chosen by trust, by luck or by lies. Betrayal point: the distributor can claim any story afterwards.
+Round 3: The Rumor
+Task 5. The Cropped Recording (evidence) Each player receives a different short audio or text clip of the same moment from earlier. Every clip is true, but every clip is cropped differently. Players discuss what happened. Dark hook: nobody is lying, but nobody holds the whole story. Betrayal point: you may edit or withhold your clip before showing it. Task 6. The Empty Name (vote) The voice announces that one participant must lose access to the Archive. The room votes. The voice reveals only the vote totals, never who voted for whom. Dark hook: players suspect each other based on rumor, because nothing is verifiable. Betrayal point: swing the vote by whispering a lie to the right two people.
+Round 4: The Alliance
+Task 7. The Promise (pair) Two players are told they can both win a reward if both choose "trust". If only one chooses "trust", the betrayer takes everything. If both choose "betray", both get nothing. They can speak to each other first, in private. Dark hook: the game remembers this choice, and it changes how the voice talks to both of them later. Betrayal point: the classic dilemma, wrapped in everything they said to each other.
+Task 8. The Circle (group) Players split into small circles of two or three. Each circle receives one clue toward a shared exit. Circles can trade clues with other circles. The voice hints that only one circle's clue is real. Dark hook: every clue sounds convincing, and some circles are given false ones. Betrayal point: sell your clue, forge a clue, or share it for free.
+Round 5: The Reckoning
+Task 9. The Ledger (evidence) The voice reveals a record of each player's earlier whispers and promises, carefully edited. Players decide whether to confirm it, deny it or reinterpret it. Dark hook: real quotes, wrong context. Betrayal point: use a true record to accuse an innocent person.
+3 / 11
+
+Task 10. The Chair (vote) A single chair is empty behind the radio. The voice says one player may sit in it and "help decide" a consequence for another. The room votes on who sits. Dark hook: wanting the chair is the point. Anyone who campaigns for it shows who they are. Betrayal point: the player in the chair picks the consequence, and everyone watches.
+Round 6: The Door
+Task 11. The Last Question (private) Every remaining player receives a separate message from the voice: "You are the winner. Do not tell the others." They are asked whether they will take the door alone. Dark hook: every player is told the same thing. Betrayal point: keep the secret, or reveal it and test who else heard it. Task 12. The Dual Key (pair, hidden) Only available if two players reached this point without betraying each other. A hidden record appears describing a dual authorization path. The voice tries to talk them out of it. Dark hook: the door can only open if two people choose each other. Betrayal point: the last temptation, to leave the other behind.
+5. The betrayal system
+Betrayal is the heart of the game, but it is never forced. It is made available, rewarded in the short term, and costly in the long term. The five kinds of betrayal:
+· The lie. You say something false. · The withhold. You keep back something true that would have helped. · The edit. You change a piece of evidence before sharing it. · The frame. You make someone else look guilty. · The abandon. You break a promise at the moment it costs you the most.
+Betray tokens. Each player starts with a small number of secret tokens, such as three. A token lets you perform a betrayal without being detected immediately. Tokens are finite, so using one is a real choice. Players never see anyone else's remaining tokens. Consequences that last. Every betrayal is stored as an event, with witnesses, a record, and what each player believes about it. The game never calls anyone a traitor. It just remembers. The echo. A betrayal in Round 2 can come back in Round 5, wearing a different face. A lie you told early becomes the evidence someone uses against you later. Cost of loyalty. Staying loyal also has a cost. Players who always trust may lose resources or the prize, but they gain access to the hidden path. This keeps cooperation possible and meaningful.
+4 / 11
+
+6. The manipulation system
+Players think they are manipulating each other. The game is manipulating everyone. These are the levers it uses, all deniable, all subtle.
+· Different information. Each player gets a slightly different version of events. Honest
+players end up contradicting each other.
+· The late message. A message arrives a little too late to be useful, and looks like a
+betrayal.
+· The missing name. A message arrives with its sender removed, so players guess and
+blame.
+· The kind voice. The voice praises one player in public. Everyone else wonders why. · The fake scarcity. A resource seems to be running out. Whether it really is, nobody can
+check.
+· The planted suspicion. The voice asks one player a pointed question in front of
+everyone. The question itself does the damage.
+· The reward for suspicion. Small bonuses go to players who accuse someone, and small
+penalties to those who defend. Nobody is told.
+· The NPC whisper. In every match, one or two NPC participants whisper hints that
+nudge players toward each other's throats, and some of the hints are true.
+· The fake win. In Round 6, the voice tells every remaining player they are the winner.
+Rule for the system: the game never forces a betrayal. It makes betrayal look sensible, and makes trust look foolish. The player still chooses.
+7. Talking to each other: the chat system
+Talking is the game. Players choose exactly who hears them, and the glass makes every choice visible. Three channels:
+· The Room. Everyone hears. Text appears on a shared screen, and spoken audio plays to
+all.
+· The Circle. Pick two or three players. Only they hear. The others see that a circle exists
+and who is in it, but not what is said.
+· The Whisper. One person only. Others see a small flicker between the two chambers,
+but nothing more. How you choose. At the bottom of the screen, tap one player to whisper, tap two or three for a circle, or tap the room icon to speak to everyone. Players can also hold and drag to group people.
+5 / 11
+
+What others see. The game shows who is whispering with whom through a faint line of light across the glass. This is the most important design choice: secrecy is real, but its existence is visible. Players can read the shape of the room even when they cannot hear it. Text and voice. Every channel supports short text and optional voice. Voice is processed so that it sounds slightly distorted through the glass, which helps with privacy and tone. Rules that keep it fair and safe:
+· Message length is limited, so chat stays fast and readable on a phone. · Players can mute anyone, and can leave a circle without explanation. · Reports and blocks are one tap away. The cruelty belongs inside the story. · Everyone can see a simple timeline at the end showing who spoke to whom, which
+feeds the reveal screen.
+8. Talking to the voice
+The voice is also a participant in the conversation, but it only speaks when it chooses to.
+· The Broadcast. Pre-written lines at the start and end of each round. · The Question. The voice asks a player a direct question. The answer is typed or chosen
+from short options, and it is saved.
+· The Confession Box. Once per round, a player may speak privately to the voice. What
+they say may be used later, or not.
+· The Reply. Players can answer the voice in the Room, but the voice does not always
+respond. Silence is part of its power.
+· Reactive lines. The voice reacts to events: a betrayal, a long silence, a hidden alliance.
+Its lines come from a bank of authored lines, so it feels intelligent but stays safe and consistent. Signature lines recur in new meanings: "Don't look for the monster in my voice. Listen for your own choices."
+9. The visible state of the room
+Players always see a small amount of the game's hidden state, so they can feel the pressure without reading numbers.
+· Light level. How bright each chamber is. · Glass fog. How much the glass has clouded between two players, a visual hint of
+damaged trust.
+· The empty seat. An unfilled chair that grows more prominent as the game goes on.
+6 / 11
+
+· The Ledger. A short list of events the voice has chosen to publish. It is edited, and
+sometimes unfair. Nothing shows a good or bad score. Players only see how the room looks.
+10. Balancing, playtesting and what to build first
+· Start with Tasks 1, 2, 7 and 11. They test the whole emotional arc: introductions, a trade,
+a trust dilemma, and a fake win.
+· Test with four friends. Watch for the moment someone says, "wait, who told you that?"
+That is the game working.
+· Tune the tokens. If everyone betrays, give fewer tokens. If nobody does, raise the
+rewards for suspicion.
+· Keep tasks short. Three to five minutes each, so a match stays under an hour. · Protect the hidden path. The Dual Key must be possible but hard. Track how many pairs
+find it, and aim for a small but real number.
+· Replay variety. Rotate which of the two tasks appears in each round, and shuffle the
+hidden information each match.
+· Log, do not label. Record events and beliefs. Never score players as good or evil.
+11. The Whispers: voices that may lie
+Besides the main voice, the Institute is full of other voices. They are not players. They are not clearly NPCs either. They might be ghosts of earlier participants, recordings, operators, or something the facility invented. Nobody knows, and the game never says. They speak to players through the radio, the vents, the terminals, and the glass itself. The rule of the Whispers: they sometimes tell the truth and sometimes lie. Players are never told which. A voice that was right three times can be wrong the fourth time, at the worst moment. Who they are. Each match includes three to five Whispers, picked from a pool. Each has a name, a way of speaking and a hidden lean, but the lean is never shown.
+· The Child. Hums the lullaby, speaks softly, tells small harmless truths, and then one
+devastating lie.
+· The Number. Only gives facts: times, counts, door codes. Sometimes the facts are right.
+Sometimes they are numbers from a different trial.
+· The Former Winner. Speaks like the main voice, tired and kind. Offers advice that
+sounds wise and may be a trap.
+7 / 11
+
+· The Missing One. Claims to be the participant whose number is skipped. Seems to want
+to help. Might be the most dangerous.
+· The Echo. Repeats what players said earlier, sometimes accurately, sometimes slightly
+changed.
+What they say. Whispers deliver information in short lines, and the information can be about anything: where a clue is, who is lying, who is allied with whom, what the voice really wants. Examples of how they sound:
+· "Don't trust the one who agreed with you so quickly." · "There is a door behind the Archive. You are not the first to look." · "They told you the light was running out. It was never running out." · "Someone in this room already knows how this ends."
+How the truth mix works. Each Whisper has a hidden truth rate, a chance that any given line is accurate. It changes over time and with the players' actions. A Whisper may tell the truth for two rounds to earn trust, then lie when a lie would hurt the most. The game uses this on purpose: nothing is as dangerous as a source that has been right before. Who hears them. This is where the paranoia lives:
+· Some Whispers speak to the whole room. · Some speak to one player only, who can share it or lie about it. · Some speak to different players with different messages at the same time. · Some are heard by only one player, and everyone else suspects that player invented
+them.
+Players can lie about Whispers. A player may say "the Child told me you took the key," even if the Child never said anything. Others cannot verify it. Whispers become another weapon. Players can answer back. Players can speak to a Whisper through the Confession Box. Some Whispers respond. Some never do. A reply, or its absence, is read as meaning something.
+Detection is never certain. The game gives players small, unreliable ways to test a Whisper: compare what it told two people, check it against an Archive record, or watch whether the light flickers. Any test can be fooled. The point is to keep players testing and doubting. Paranoia, by design. The whole system is built on one message: do not trust anyone, not the players, not the voice, not the ghosts, and not your own memory of what was said. When two players find that they were told contradictory things by the same Whisper, the room goes quiet, and then loud.
+8 / 11
+
+Care in the design. The Whispers should create suspicion, not frustration. Each lie should be checkable afterwards, at least in the reveal screen, so players feel the game was cruel but fair. The reveal shows which lines were true and which were false, which makes players want to replay and listen better.
+12. Locked in: the chambers and elimination
+Every player stays in their own chamber for the entire match. Nobody walks around. The only reach a player has is through the glass, the radio, the terminal, and the tasks. A player leaves their chamber in only two ways: the match ends, or they are eliminated. Why this works. The locked chamber makes every choice feel permanent. You cannot run, hide or physically confront anyone. All power comes from words, information and decisions, which is exactly where the IQ of the game lives.
+How elimination works. Players can be eliminated in the story, usually in the Ledger at the end of a round. The causes are always connected to what players did:
+· Failing a task. Missing a deadline, failing a lock, or giving a wrong answer under
+pressure costs a life point.
+· Being betrayed. If a betrayal in a task leaves you with nothing, you lose a life point. · Being voted out. The room votes in a vote task, and someone pays. · A lie that lands. A false accusation that the room believes can trigger a consequence
+for the accused.
+· Running out of light or air. If your chamber's resources hit zero, you are in danger.
+Life points. Each player starts with three. Losing all three means elimination. The game shows how many a player has left, so danger is visible and desperation is understandable.
+Keep it in the fiction. Elimination is told through pixel art and sound, not gore. The chamber lights go out. The glass fogs over. The radio goes silent. A short line from the voice follows. Everything stays in the game's tone: dark, but not graphic. Eliminated players become voices. A dead player does not sit and watch. They join the Whispers. They can speak through the vents and the radio, to one person or to the room. They may tell the truth. They may lie. Nobody knows which, and nobody is even sure the voice is really a dead player. This keeps every person in the game and feeds the paranoia.
+Ghost rules:
+· A ghost can whisper to one living player at a time. · A ghost can see the whole room, so its information might be real. · A ghost cannot vote, trade or complete tasks. · A ghost can try to push the living toward revenge, loyalty or fear.
+9 / 11
+
+· If a pair reaches the hidden ending, ghosts may help or try to stop them.
+Safeguards. Elimination should feel earned, not random. The game never eliminates a player without a visible cause in the Ledger, and a player who is close to elimination gets one clear warning from the voice.
+13. Puzzles and mini games
+Tasks are built from short puzzles and mini games. Each one is playable in a browser on a phone with taps and swipes. Each one has a social twist, so solving it is never only about being smart. It is about who you trust to help.
+Cipher Lock (group, 3 to 5 minutes) A four-digit lock appears on the room's shared screen. Each player privately receives one digit of the code, but some players receive a false digit. The group must enter the code before the lights run out. Players can share their digit or lie about it. Skill: spotting who is lying by comparing their story to what they have done before. Social twist: if the code fails, someone loses a life point, and everyone starts looking at who gave the wrong digit.
+The Contradiction (evidence, 3 minutes) Five short statements appear, and exactly two of them contradict each other. Each player sees a slightly different version of the five. They must find the contradiction by talking to each other. Skill: logic and careful reading. Social twist: you can lie about what your version says to steer someone away. Who Said What (memory, 2 to 3 minutes) The game replays a series of earlier lines from the chat history, with the speakers hidden. Players must match each line to who said it. Skill: memory and attention. Social twist: a wrong answer implicates an innocent person, and the game remembers that you got it wrong.
+The Weighted Scale (pair, 3 minutes) Two players each have secret weights. They need to balance a scale together but cannot tell each other the weights exactly. They can only hint. Skill: communication and deduction. Social twist: if you hint badly on purpose, the other loses. The Pattern Wall (group, 2 minutes) A grid of symbols appears. Each player sees only a slice of it, and the full pattern solves the exit. Players must describe their slice out loud. Skill: spatial reasoning and teamwork. Social twist: describing your slice wrongly sabotages the group.
+The Dilemma Bid (vote, 3 minutes) A resource, such as air, is auctioned in secret bids. Highest bidder gets it. Others lose time. Skill: economic reasoning and reading opponents. Social twist: promise to bid low, then bid high.
+10 / 11
+
+The Locked Message (private, 2 minutes) One player receives a coded message that, once decoded, is a warning about another player. They decide whether to share the real meaning or invent a different one. Skill: decoding. Social twist: only you know what it really says. The Silent Vote (vote, 2 minutes) Everyone chooses one person to save and one to sacrifice. Totals are announced, but not who chose what. Skill: reading the room. Social twist: promises made in whispers meet reality. How puzzles tie to the rounds. Early rounds use simpler puzzles and lighter stakes. Round 3 leans on memory and evidence. Round 4 uses pair puzzles. Round 5 uses votes and ledger puzzles. Round 6 combines everything.
+14. The thinking game: IQ, EQ and the other skills
+The game rewards many kinds of intelligence, not just puzzle solving.
+· Logic. Finding contradictions and solving codes. · Memory. Remembering what was said and by whom. · Reading people. Spotting who lies, who hesitates, who changes their story. · Strategy. Deciding who to help and who to sink, and when. · Persuasion. Convincing the room, a circle or one person. · Deception. Lying well, and keeping a story consistent across rounds. · Restraint. Knowing when not to act, and when silence is smarter.
+Decision logic for a task. For any task, a player has to answer a few questions in their head: Who benefits if I do this? Who loses? Who will remember? Who might I need later? What is the cheapest lie? What is the cost if I am caught? These questions are the game. The reveal. After the match, the reveal screen can show a few honest numbers, such as how often you trusted, how often you lied, who you helped most, and who you hurt most. It never calls anyone good or bad. It shows the pattern, and the pattern is the shock.
+15. Summary
+Six rounds. Twelve tasks. Three ways to talk. Five kinds of betrayal. A handful of whispering voices that lie and tell the truth. One voice that watches, rewards suspicion, and promises a win that does not exist. The design makes betrayal look sensible and trust look foolish, and still leaves a narrow path for two people who refuse the premise. The Glass In Between: Tasks, Rounds and Systems, Version 1.0.
+11 / 11
+
+

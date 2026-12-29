@@ -1,0 +1,150 @@
+The Glass In Between: Game Design Document
+A browser-based multiplayer psychological horror game about manipulation, manufactured scarcity, and the distance between seeing a person and recognizing them. Version 1.0 | 28 December 2026
+1. The vision
+The Glass In Between is a social deception game for 4 to 12 players, with a single-player mode. It runs in any browser, on phone, tablet or PC, with no download. Friends share a link, a room fills up, and the experiment begins. The feeling we are building: players should feel shocked and hooked by the world itself. The game pulls out the worst in people, the envy, the suspicion, the hunger to be the only survivor, and then shows them what that cost. The promise to the player: one person can win freedom. The truth: the Institute built that promise to make everyone an enemy. Even the winner cannot truly win. The hidden possibility: two players can walk out together by refusing the premise that someone else must lose.
+2. Reference games and what we take from each
+· Among Us: the easy, social, who-do-you-trust loop. Anyone can join in seconds, and the
+drama comes from the players.
+· Undertale: choices that the game remembers, and a story that reacts to how you play. · Zero Escape (Nine Hours, Nine Persons, Nine Doors): strangers in a facility, a
+mysterious voice, a deadly game, and a secret ending that rewards trust. This is our closest cousin.
+· I Have No Mouth and I Must Scream: a system that does not just hurt people, it makes
+them turn on each other. This is the emotional target.
+· The Stanley Parable: a narrator who toys with the player. · Doki Doki Literature Club: a game that turns and looks at the person holding the
+controller. Our blend: the accessibility of Among Us, the memory and heart of Undertale, and the cruelty of the Institute.
+1 / 10
+
+3. The world
+The Institute belongs to no known government, company or university. Its location is never confirmed. It feels less like a place and more like a condition. The facility:
+· The Chambers: individual spaces divided by transparent glass. Privacy is imperfect:
+silhouettes, reflections and sound leaks betray people.
+· The Common Room: a shared space where everyone can see each other but nobody
+can assume they have the same information.
+· The Archive: recordings, transcripts and photographs from earlier trials, many
+damaged, duplicated or altered.
+· The Examination Rooms: controlled spaces where players meet evidence and dilemmas
+that may contradict one another.
+· The Observation Wing: where the monitors sit. Its true purpose is hidden. · The Control Room: the believed source of the radio voice.
+The glass is the game's central image. Players can see faces, tears, anger and exhaustion. They can speak through radios and terminals. But visibility is not intimacy, and communication is not understanding. The glass resists force: pushing or striking it only causes injury. The Institute wants everyone to believe the glass is the natural order, that everyone is alone. The secret ending proves the glass is a designed barrier, not proof that connection is impossible.
+4. The voice
+A deep, calm, articulate voice over the radio. It never shouts and never sounds like a cartoon villain. Its politeness is the threat. It opens the game: "Hello, and welcome. I hope you're comfortable. Although, I suppose comfort is a rather meaningless concept when one has no idea where one is." Its signature line, which returns in changed meanings throughout the game: "Don't look for the monster in my voice. Listen for your own choices." Early it sounds like a warning. Later it sounds like an accusation. Near the end it becomes an admission. The voice is not supernatural. It is a position, not necessarily one irreplaceable person. It can be surprised, can misjudge, and can be fooled by incomplete reports.
+2 / 10
+
+5. The players are the characters
+There is no fixed cast. No hero, no villain, no genius, no coward. Each player creates their own identity: a name, an appearance, a self-presentation, a bit of personal history. That identity is only a story they tell about themselves, and their actions test it. There is no good or evil meter. The game never labels anyone. Instead it stores what happened, who witnessed it, what evidence exists, and what each person believes happened. Meaning stays contested. Consequences are the real character system:
+· Promises remembered, broken, kept or disputed. · Information shared, withheld, invented or edited. · Trust built through repeated behavior. · Reputations that differ for each person, because everyone saw a different slice of the
+truth.
+· Consequences that last, even when a player regrets what they did.
+6. How the game plays
+The game runs in rounds, like Among Us. Each round has a day phase and a task phase, and a typical full game lasts 30 to 60 minutes. Day phase. Everyone sits behind their own glass in the Common Room. Players talk through radios. You can speak to the whole room, or whisper to one person. Others can see you whispering, but not what you say. That gap is where suspicion grows. Task phase. The voice hands out small tasks. Share a resource or hoard it. Choose who gets a clue. Read a document and report what it said. Vote on who loses access to the Archive. Every task has a cost, and nothing is labeled right or wrong. Hidden information. Each player secretly receives a different version of events. When you share what you know, someone else holds a conflicting version. Lies, fights and alliances come from this gap, and nobody even has to be a designated traitor. The Institute's hand. After alliances form, the voice introduces information that destabilizes them: a missing resource, a delayed message, a private conversation that surfaces as evidence. The Institute never has to tell anyone to hate anyone. It only has to make each person fear that someone else will act first. Game modes:
+· Multiplayer, 4 to 12 players: the main mode. Real people reading and playing each
+other.
+3 / 10
+
+· Single player: the other participants are AI-driven NPCs with their own claims, beliefs
+and memories.
+· Mixed rooms: NPCs fill empty seats so a room of 4 friends can still feel like a crowd of
+12.
+7. The manipulation system
+The whole game manipulates the players, while the players believe they are manipulating each other. This is the core design. There are three layers. Layer one: player against player. Whispers, bluffs, false promises, shared secrets, public accusations. This is the surface game, and it is fun on its own. Layer two: the voice against everyone. The voice rewards suspicion and punishes trust in small, deniable ways. A resource arrives late. A message arrives with its sender name missing. A recording is true but cropped. The players blame each other, not the system. Layer three: the fake win. Late in the game, NPC voices, special tasks and staged moments convince a player that they are the winner. A door opens. Music swells. They are congratulated. But they were only chosen to inherit the Institute's role. The win is the trap. The data model underneath. The game never scores anyone as good or evil. It records seven separate things, because truth and belief are not the same:
+· Event: what actually happened. · Witness: who saw or heard it. · Record: what the facility captured. · Claim: what a player says happened. · Belief: what another player thinks happened. · Relationship: the history between two players. · Interpretation: the meaning someone gives to an event.
+A player can tell the truth and not be believed. A recording can be accurate and still mislead. A rumor can be false and still cause real damage. That separation is what makes betrayal feel personal.
+8. The endings
+Endings are not moral grades. They are conclusions to a particular history of choices, and the game never tells the player they were good or bad.
+4 / 10
+
+Ending I, The Last Survivor. You are the final participant and you are congratulated. A door opens into a quiet room. You are handed a document: you have been selected to continue the experiment. The previous director was also a winner. You have not escaped the Institute, you have inherited it. "You wanted to be the last one standing. And here you are. Alone. Isn't that what you wanted?"
+Ending II, The Empty Room. You betrayed or outmaneuvered everyone and reach the exit. The room beyond is empty. You are free to leave, but you cannot reconcile freedom with having no one you trust. "You spent so much time learning how to recognize a lie. Tell me, when was the last time you recognized the truth?"
+Ending III, The Good Person. You repeatedly helped others and refused to treat people as disposable. You may have been exploited or left behind anyway. A final message you wrote is found by another participant, who reads it and deletes it. "I hope you become someone you can live with."
+Ending IV, The Architect. You reach the control room and take control rather than dismantle the system. A new group awakens. You begin the familiar announcement. "Hello, and welcome. I hope you're comfortable."
+Ending V, The Silence. You withdraw and refuse to give the Institute the reactions it expects. The facility decays. The voice asks whether your refusal is rebellion or surrender. The game does not answer. "There was never a question you were required to answer."
+Secret Ending VI, The Glass Between Two. Two players reach the final stage without treating their bond as a temporary bargain. They shared information when hiding it was safer. They each had chances to betray and did not. They find an old record of a dual authorization path the Institute hid because it contradicts the one-winner premise. The voice tries to persuade them they have come too far to risk their own escape. They refuse the choice as presented and authorize the exit together. "Two of you? Together? How very inconvenient." They step outside into morning. It is not happiness. It is the refusal to accept that another person's freedom must be the price of their own.
+9. Replay and the second playthrough
+The goal is that players finish a run and immediately want another. The hope in the first run is the bait. The second run is where the game turns.
+The near-miss. People replay when they almost won and know exactly what they would change. Every ending should leave a feeling of "if only I had trusted her."
+The second run. On a repeat playthrough the game feels colder. The false wins come sooner, the voice remembers the player, and the old tricks stop working. Hope is taken away again.
+5 / 10
+
+The crack. Total hopelessness makes players feel cheated and quit. So the secret ending stays hidden and very difficult, but real. Small clues across runs hint that something else exists: the missing participant number, the impossible timestamp, the lullaby in the ventilation, the terminal phrase "THE WALL IS NOT THE BOUNDARY." Players who find the way out never forget it, and those who do not keep searching. Every game differs. Hidden information shuffles each run, and real humans make the drama unrepeatable, which is the secret of Among Us. Progress that persists:
+· A profile that evolves across runs. · Archive files that unlock a little more each game. · Easter eggs that reward careful observation and community theories. · Ending collection, with the secret ending shown as a blank slot.
+10. The reveal screen
+At the end of every run, the game replays the player's own choices back at them: who they trusted, who they used, who they abandoned, how easily they were swayed, and what each other player believed about them. It does not judge. It shows evidence. This is also the central shareable moment. People screenshot their reveal screen and post it, because it is a story about their friends: "You will not believe what my friend did to me." The final mirror points at the person holding the controller. The game is not only about the Institute watching participants. It is about the player who believed they were outside the experiment because they were only playing a game.
+11. Going viral
+· Instant access. Free, in the browser, no download, no account to start. A friend sends a
+link, a room fills up, and the game begins in seconds.
+· Shareable betrayal. Players tell stories about what happened. Build the moments that
+people want to tell.
+· The reveal screen as a post. Design it to look striking in a screenshot, with names, trust
+lines and the final line from the voice.
+· A mystery for communities. Hidden files, the missing participant, the impossible
+timestamp. Players will theorize publicly, which becomes free marketing.
+· Streamer friendly. Whispers, accusations and fake wins make great content. Add a
+spectator mode and a clip-friendly reveal.
+· Built for any screen. Phone, tablet and PC with the same room code.
+6 / 10
+
+12. A note on tone and care
+The cruelty belongs inside the story. The game can pull out suspicion and betrayal, and the ending can take the hope away, but the player should be respected outside the fiction. That means clear content warnings, easy ways to leave a room, no real-world harassment tools such as unfiltered private chat with strangers, and a reveal screen that shows evidence rather than insulting the player. Hopelessness that feels designed and meaningful keeps people coming back. Hopelessness that feels like a trick on them makes them quit.
+13. Building it: a first plan
+The project is large, so build it in small, playable steps. 1. Prototype the core loop. Four players, one room, a day phase with whispers, one simple task, one ending. Prove that it is fun before adding anything else. 2. Add hidden information. Give each player a different version of events and let the arguments begin. 3. Add the voice. Script the opening broadcast and a handful of reactive lines. 4. Add the fake win and the reveal screen. These are the emotional and viral core. 5. Add the Archive and the mysteries. Drip the lore across runs. 6. Scale to 12 players and add single player with NPCs. 7. Add the secret ending last, once everything else works.
+A good technical path for a browser game that works on every device is a web app built with JavaScript or TypeScript, with a real-time connection for rooms and chat. Start with a simple text-and-voice prototype before investing in art.
+15. Art direction: dark, beautiful, pixel
+The game is 2D pixel art, simple and crisp, and it is dark and beautiful at the same time. The pixels stay low resolution. The light is where the beauty lives. The look. Deep blue-teal and violet shadows, with one cold bright glow bleeding through the glass. Light shafts and drifting dust in the beams. Weak light sources and deep shadows, so the dark feels bigger than the room. Shadows lean cool and highlights lean warm, which is the hue-shifting trick that makes pixel shadows look rich instead of flat. The glass light. The glass is the star of every scene. A pale light falls through it and casts a faint reflection of each player's pixel character over the face of the person behind the next pane. Reflections are layered over faces, which is the game's central image. A light left on in a room nobody can enter becomes a recurring motif.
+7 / 10
+
+Light as a mechanic. Light can mean something in play: a chamber light that dims when someone is isolated, a lamp that flickers when the voice lies, a glow that only some players can see. The light tells a story before any text does. Keep the light consistent. One main light direction per scene, so the world feels real, with the glass glow as a second, colder source. Palette. Keep it small, around sixteen to thirty-two colors. Near-black navy, deep violet, cold teal, bone white for the glass glow, and one warm accent such as amber for hope, which the game takes away at the worst moment. References for the mood. Omori and The Last Door show how pixel art can feel intimate and disturbing, using shadows and minimal light to let the player's imagination fill in the dread.
+16. Text choices and the interface
+Most of the game is read and chosen, like a visual novel, with live conversation on top.
+· Choice menus. During tasks, the voice gives short text choices, usually two to four. No
+choice is labeled good or bad.
+· Typed dialogue lines. Text appears one letter at a time with a soft sound, and the voice's
+lines are slower and calmer than everyone else's.
+· Whisper menu. Pick one person, then write or choose a line. Everyone else sees only
+that you whispered.
+· Evidence cards. Documents, recordings and photographs appear as small cards players
+can show, hide, fake or edit before sharing.
+· Phone friendly. Large tap targets, short lines, and a layout that works in portrait and
+landscape.
+17. The pixel character maker
+Before the game, every player draws themselves. Think of how people paint their own Minecraft skin, but smaller and faster.
+· A small canvas. Start with a 16 by 16 grid, with an optional 32 by 32 mode for people
+who want detail.
+· Simple tools. Pencil, eraser, fill, color picker, undo, mirror mode so the left side copies to
+the right, and a live preview.
+· A locked palette. Players pick from the game's palette so every character still looks like
+it belongs in the world, even when the drawing is wild.
+8 / 10
+
+· Starter templates. A few blank bodies and hairstyles to color, for people who do not
+want to draw from scratch.
+· Name and a claim. Players add a name and one sentence about who they say they are,
+which the game later tests with their actions.
+· Live behind the glass. The drawn character appears in the player's chamber, reflected
+in the glass, with their expression changing through a few simple frames such as calm, afraid, angry and smiling.
+· Shareable. A button saves the character as a small image, because people love posting
+what they drew. This is a free viral lever, the same way Minecraft skins spread.
+· Optional hidden twist. In late scenes the game can show a player's own drawing back at
+them, which lands harder because they made it.
+18. What the research says about going viral
+A quick look at what has worked for social games like this:
+· Simple to learn, deep to play. Among Us became huge because anyone could
+understand it in seconds, and the social deduction layer gave it hours of depth. Keep the core loop that simple.
+· Streamers matter. Its breakout moment was driven by streamers playing it, and the viral
+trigger was external, not engineered. Build for watchability: short, clear, dramatic moments.
+· A game that needs a long tutorial will not spread on stream. Teach the rules inside the
+first two minutes.
+· Instant play wins. Browser games that run from a shared link are the best fit for
+spontaneous groups on any device.
+· Keep everyone in the game. Modern social deduction design avoids eliminating players
+early. Give out-of-the-game players a role, such as a ghost voice in the Archive, so nobody sits and waits.
+· Make every group's story different. The strongest social games succeed because the
+players create the real story.
+· Fun first. Dale and Dawson Stationery Supplies grew through social media clips. Think
+about what people will clip: whispers, fake wins, and reveal screens.
+19. The final truth
+The Institute's greatest deception is not that only one person can win. It is the claim that the players' behavior proves it was right about them all along.
+9 / 10
+
+The experiment can pressure people, mislead them and make cooperation expensive. It cannot make the meaning of another person disappear completely. Two players can still decide that the other is not merely an obstacle. That choice does not erase the suffering or guarantee a happy future. It only breaks the experiment's central assumption. One person can defeat everyone and still lose. Two people can lose almost everything and still refuse to make an enemy of each other. The player is not asked to become a hero. The player is asked to decide what their actions mean, and to live with the fact that other people may remember them differently. The Glass In Between: Game Design Document, Version 1.0.
+10 / 10
+
+
